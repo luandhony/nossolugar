@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nosso Lugar — Debora & Luan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Nosso Lugar</h1>
+      <p class="subtitle">Um espaço interativo para Debora Vezetiv e Luan Dhony — escrevam, desenhem e guardem memórias juntos.</p>
+    </header>
+
+    <main class="grid">
+      <section class="panel">
+        <h2>Mensagens</h2>
+        <div class="post-form">
+          <input id="nome" placeholder="Seu nome (ex: Debora ou Luan)" />
+          <textarea id="texto" placeholder="Escreva algo para nós..."></textarea>
+          <div class="row">
+            <button id="postBtn">Publicar</button>
+            <button id="limparMensagens">Limpar mensagens</button>
+          </div>
+        </div>
+        <ul id="mural" class="mural"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Galeria</h2>
+        <p class="small">Envie fotos — aparecem para os dois (salvas localmente no navegador).</p>
+        <input id="fileInput" type="file" accept="image/*" />
+        <div class="galeria" id="galeria"></div>
+        <button id="limparGaleria">Limpar galeria</button>
+      </section>
+
+      <section class="panel full">
+        <h2>Desenhamos Juntos</h2>
+        <p class="small">Use mouse ou touch. Botões: limpar, trocar cor, salvar desenho.</p>
+        <div class="draw-tools">
+          <input type="color" id="cor" value="#d94a72" />
+          <input id="grosso" type="range" min="1" max="30" value="4" />
+          <button id="limparCanvas">Limpar</button>
+          <button id="salvarCanvas">Salvar como imagem</button>
+        </div>
+        <canvas id="canvas"></canvas>
+      </section>
+
+      <section class="panel center">
+        <h2>Presença</h2>
+        <p class="small">Clique quando estiver aqui junto — quando ambos clicarem, algo acontece.</p>
+        <div class="presencas">
+          <button class="presBtn" data-side="eu" id="presEu">Luan Dhony: Estou aqui</button>
+          <button class="presBtn" data-side="ela" id="presEla">Debora vezetiv: Estou aqui</button>
+        </div>
+        <div id="coraçãoArea" class="coração-area"></div>
+        <button id="resetPres">Resetar presença</button>
+      </section>
+    </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
